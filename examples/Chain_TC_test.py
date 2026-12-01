@@ -35,7 +35,3 @@ S=0.5*sigma_z
 
 func=Chain_TC_LS.Chain_TC(S, dt, N, J_prms)
 ranklist=func.compute_chain_f(epsrel, d=2)
-
-
-with open(r'C:\Users\ajd31\OneDrive - University of St Andrews\Python Scripts Year 1\pickledata\single_dissipative_bond_dim.pickle', "wb") as f:
-    pickle.dump(ranklist, f)
